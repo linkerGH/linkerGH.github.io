@@ -5,12 +5,13 @@
 
 const SITE_DATA = {
   profile: {
-    name: "你的名字",
-    initials: "YN",
+    name: "林镇康",
+    initials: "LZK",
     role: "全栈开发工程师",
     tagline: "把复杂问题做成好用、好看、跑得稳的产品",
     intro:
-      "专注于 Web 前后端开发与工程化实践，喜欢从需求拆解到上线交付完整闭环。写过高并发接口，也打磨过交互细节，习惯用数据验证方案、用文档沉淀经验。",
+      "沈阳工业大学自动化专业本科，重视工程实现与系统稳定性。技术栈与项目经历见下方。",
+    education: "沈阳工业大学 · 自动化 · 本科",
     location: "中国 · 可远程 / 可接受 relocation",
     email: "yourname@example.com",
     availability: "正在寻找全职机会 · 可随时面试",
@@ -179,10 +180,5 @@ const SITE_DATA = {
       title: "开源项目维护 · OpenUI",
       desc: "独立发起并维护轻量组件库，处理 issue、完善文档与测试，累计 120+ Stars。"
     },
-    {
-      period: "2022.09 — 2026.06",
-      title: "计算机科学与技术 · 本科",
-      desc: "主修数据结构、操作系统、计算机网络、软件工程；多次参与校内黑客松并获奖。"
-    }
   ]
 };

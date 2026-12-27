@@ -74,6 +74,7 @@ function renderProfile() {
   $("#heroRole").textContent = p.role;
   $("#heroTagline").textContent = p.tagline;
   $("#heroLocation").textContent = p.location;
+  $("#terminalName").textContent = '"' + p.name + '"';
   $("#terminalProjects").textContent = SITE_DATA.projects.length;
   $("#aboutIntro").textContent = p.intro;
   $("#footerText").textContent = "© " + new Date().getFullYear() + " " + p.name;
@@ -81,6 +82,7 @@ function renderProfile() {
   $("#heroRoleTags").innerHTML = p.targetRoles.map(r => `<span class="pill">${r}</span>`).join("");
   $("#aboutRoles").innerHTML = p.targetRoles.map(r => `<span class="pill">${r}</span>`).join("");
   $("#aboutMeta").innerHTML = [
+    ...(p.education ? [`<span class="meta-chip">${p.education}</span>`] : []),
     `<span class="meta-chip">地点 · ${p.location}</span>`,
     `<span class="meta-chip">邮箱 · ${p.email}</span>`,
     `<span class="meta-chip">状态 · ${p.availability}</span>`
