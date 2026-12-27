@@ -8,6 +8,10 @@
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <canvas class="burst-canvas" id="burstCanvas" aria-hidden="true"></canvas>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"><span></span></div>
   <a class="skip-link" href="#main">跳到正文</a>
 
   <header class="site-header" id="siteHeader">
@@ -37,6 +41,7 @@
 
   <main id="main">
     <section class="hero section" id="top">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <div class="status-pill">
@@ -198,5 +203,6 @@
 
   <script src="./data.js"></script>
   <script src="./main.js"></script>
+  <script src="./effects.js"></script>
 </body>
 </html>
