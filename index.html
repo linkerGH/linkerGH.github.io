@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="个人技术作品集：技术栈、项目展示与求职联系" />
+  <title>作品集 · 你的名字</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark" id="brandMark">YN</span>
+        <span class="brand-name" id="brandName">你的名字</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#skills">技术栈</a>
+        <a href="#projects">项目</a>
+        <a href="#timeline">经历</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换深浅色主题" title="切换主题">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <a class="btn btn-sm btn-primary nav-cta" href="#contact">联系我</a>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="展开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span id="availability">正在寻找全职机会</span>
+          </div>
+          <p class="hero-hello">你好，我是</p>
+          <h1 class="hero-title" id="heroName">你的名字<span class="accent">.</span></h1>
+          <p class="hero-role" id="heroRole">全栈开发工程师</p>
+          <p class="hero-tagline" id="heroTagline">把复杂问题做成好用、好看、跑得稳的产品</p>
+          <div class="hero-tags" id="heroRoleTags"></div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">查看项目 <span aria-hidden="true">→</span></a>
+            <button class="btn btn-ghost" id="copyEmailHero" type="button">复制邮箱</button>
+          </div>
+          <p class="hero-location" id="heroLocation"></p>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+              <span class="terminal-title">profile.ts</span>
+            </div>
+            <div class="terminal-body">
+              <div class="code-line"><span class="ln">01</span><span class="kw">const</span> <span class="va">developer</span> = {</div>
+              <div class="code-line"><span class="ln">02</span>&nbsp;&nbsp;<span class="pr">name</span>: <span class="st">"你的名字"</span>,</div>
+              <div class="code-line"><span class="ln">03</span>&nbsp;&nbsp;<span class="pr">focus</span>: [<span class="st" id="typewriter">"React"</span><span class="cursor"></span>],</div>
+              <div class="code-line"><span class="ln">04</span>&nbsp;&nbsp;<span class="pr">status</span>: <span class="st">"open to work"</span>,</div>
+              <div class="code-line"><span class="ln">05</span>&nbsp;&nbsp;<span class="pr">shipped</span>: <span class="nm" id="terminalProjects">6</span>,</div>
+              <div class="code-line"><span class="ln">06</span>};</div>
+              <div class="code-line"><span class="ln">07</span><span class="cm">// 用代码把想法变成产品</span></div>
+            </div>
+          </div>
+          <div class="floating-badge badge-a">TypeScript</div>
+          <div class="floating-badge badge-b">React · Node.js</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-bar reveal" id="statsBar"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / 关于我</span>
+          <h2>做个简单介绍</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <p class="about-text" id="aboutIntro"></p>
+            <div class="about-meta" id="aboutMeta"></div>
+          </div>
+          <div class="about-side reveal">
+            <h3>求职意向</h3>
+            <div class="pill-list" id="aboutRoles"></div>
+            <h3>我能带来的</h3>
+            <ul class="check-list">
+              <li>从 0 到 1 独立完成需求设计、开发与上线</li>
+              <li>重视代码可维护性、性能与交互体验</li>
+              <li>习惯写文档、做复盘，能快速融入团队</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / 技术栈</span>
+          <h2>工具箱</h2>
+          <p class="section-sub">按方向筛选，进度条代表熟练度与项目使用深度</p>
+        </div>
+        <div class="filter-row reveal" id="skillFilters" role="tablist" aria-label="技术栈分类"></div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 / 项目</span>
+          <h2>精选作品</h2>
+          <p class="section-sub">点击任意项目查看背景、技术难点与成果</p>
+        </div>
+        <div class="project-toolbar reveal">
+          <div class="filter-row" id="projectFilters" role="tablist" aria-label="项目分类"></div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+            <input type="search" id="projectSearch" placeholder="搜索项目或技术标签..." aria-label="搜索项目" />
+          </label>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+        <p class="empty-state" id="projectEmpty" hidden>没有匹配的项目，换个关键词试试。</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 / 经历</span>
+          <h2>一路走来</h2>
+        </div>
+        <div class="timeline" id="timelineList"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <span class="section-index">05 / 联系我</span>
+        <h2>聊聊下一步？</h2>
+        <p>如果你正在寻找靠谱的开发者，或者想一起做点有意思的项目，欢迎随时联系。</p>
+        <div class="contact-actions">
+          <button class="btn btn-primary btn-lg" id="copyEmailContact" type="button">复制邮箱</button>
+          <a class="btn btn-ghost btn-lg" id="resumeLink" href="#" target="_blank" rel="noopener">下载简历</a>
+        </div>
+        <div class="social-links" id="socialLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footerText">© 2026 你的名字</span>
+      <span>Built with HTML · CSS · JS · Hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel">
+      <button class="modal-close icon-btn" type="button" data-close-modal aria-label="关闭弹窗">✕</button>
+      <div class="modal-cover" id="modalCover"></div>
+      <div class="modal-content">
+        <div class="modal-meta" id="modalMeta"></div>
+        <h3 id="modalTitle"></h3>
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="pill-list" id="modalTags"></div>
+        <h4>核心功能</h4>
+        <ul class="modal-list" id="modalHighlights"></ul>
+        <div class="modal-block">
+          <h4>技术难点与解法</h4>
+          <p id="modalChallenge"></p>
+        </div>
+        <div class="modal-block">
+          <h4>成果</h4>
+          <p id="modalOutcome"></p>
+        </div>
+        <div class="modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="返回顶部" title="返回顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
